@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "build": 2,
+  "releasedAt": "2026-12-12",
+  "notes": [
+    "Nova aba Atualizar: o Jarvis avisa quando há versão nova",
+    "Verificação automática ao abrir e botão Verificar agora",
+    "Download da nova versão direto pelo aplicativo"
+  ],
+  "iosUrl": "https://github.com/Alaaneto/jarvis-updates/releases/latest/download/Jarvis.ipa",
+  "androidUrl": "https://github.com/Alaaneto/jarvis-updates/releases/latest/download/Jarvis.apk",
+  "releaseUrl": "https://github.com/Alaaneto/jarvis-updates/releases/latest"
+}
