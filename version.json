@@ -1,11 +1,12 @@
 {
-  "version": "0.2.0",
-  "build": 2,
+  "version": "0.3.0",
+  "build": 3,
   "releasedAt": "2026-12-12",
   "notes": [
-    "Nova aba Atualizar: o Jarvis avisa quando há versão nova",
-    "Verificação automática ao abrir e botão Verificar agora",
-    "Download da nova versão direto pelo aplicativo"
+    "Reconhecimento de voz: ao abrir pela Siri, o Jarvis já entra ouvindo",
+    "Conversa por voz em português, com resposta falada e escuta contínua da conversa",
+    "Botão de microfone para ligar e desligar a escuta",
+    "Aba Atualizar com aviso de nova versão"
   ],
   "iosUrl": "https://github.com/Alaaneto/jarvis-updates/releases/latest/download/Jarvis.ipa",
   "androidUrl": "https://github.com/Alaaneto/jarvis-updates/releases/latest/download/Jarvis.apk",
