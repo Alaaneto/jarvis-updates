@@ -1,12 +1,11 @@
 {
-  "version": "0.3.0",
-  "build": 3,
+  "version": "0.4.0",
+  "build": 4,
   "releasedAt": "2026-12-12",
   "notes": [
-    "Reconhecimento de voz: ao abrir pela Siri, o Jarvis já entra ouvindo",
-    "Conversa por voz em português, com resposta falada e escuta contínua da conversa",
-    "Botão de microfone para ligar e desligar a escuta",
-    "Aba Atualizar com aviso de nova versão"
+    "Voz do Jarvis mais alta, no alto-falante principal",
+    "Abrir aplicativos por voz: Mercado Livre, WhatsApp, Instagram, YouTube, Spotify, Mapas, Gmail, Amazon e Shopee",
+    "Busca dentro do aplicativo: peça, por exemplo, abra o Mercado Livre e procure por carrinho Hot Wheels"
   ],
   "iosUrl": "https://github.com/Alaaneto/jarvis-updates/releases/latest/download/Jarvis.ipa",
   "androidUrl": "https://github.com/Alaaneto/jarvis-updates/releases/latest/download/Jarvis.apk.zip",
